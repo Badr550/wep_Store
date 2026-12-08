@@ -48,6 +48,6 @@ It focuses on practicing layout design and building clean UI using only HTML and
 
 ## 👨‍💻 Author
 
-Your Name  
-GitHub: (add link)  
-LinkedIn: (www.linkedin.com/in/badr-ahmed-13b864300)
+Badr Ahmed  
+GitHub: https://github.com/Badr550  
+LinkedIn: https://linkedin.com/in/badr-ahmed-13b864300
